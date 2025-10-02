@@ -1,0 +1,15 @@
+{
+  "check_interval_minutes": 30,
+  "email_notifications": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "your_email@gmail.com",
+    "sender_password": "your_app_password",
+    "recipient_emails": ["recipient@example.com"]
+  },
+  "webhook_notifications": {
+    "enabled": false,
+    "webhook_url": "https://your-webhook-url.com/endpoint"
+  }
+}
